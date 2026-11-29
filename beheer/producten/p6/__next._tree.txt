@@ -1,4 +1,7 @@
-:HL["/zorgwebsite/_next/static/css/32478732055632b3.css","style"]
+:HL["/zorgwebsite/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zorgwebsite/_next/static/media/9cc5b37ab1350db7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zorgwebsite/_next/static/media/e6099e249fd938cc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zorgwebsite/_next/static/css/8349156b6ef14f48.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"parts","t":"oc","k":"beheer/producten/p6","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
-0:{"b":"7b0eFGjTcx6k6l1tD43vs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7PiV82lBQXaJU4myh7LOM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
