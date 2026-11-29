@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Concept. Voor livegang aanvullen met goedgekeurde winkel- en nieuwspagina's en gecontroleerde canonical URLs. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/over-ons/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/dagbesteding/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/activiteiten/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/kennismaken/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/contact/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/veelgestelde-vragen/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/webshop/</loc></url>
+  <url><loc>https://www.dagbestedingmijnwerkenzo.nl/nieuws/</loc></url>
+</urlset>
