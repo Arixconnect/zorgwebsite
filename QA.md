@@ -1,0 +1,2 @@
+# Controle van de preview
+29 Playwright-scenario’s geslaagd op de lokale Next.js-server. De tests omvatten alle vier betaaluitkomsten, herroeping, product- en nieuwsbeheer, categoriebeheer, voorraad, reset, interne links en afbeeldingen. De overloopcontrole is uitgevoerd op 375, 390, 768, 1024 en 1440 px. Axe vond bij de twaalf geteste schermen geen overtredingen van de geselecteerde regels. De screenshots en deze browsertests dateren van vóór de laatste typografiewijziging. De nieuwe Pages-export is gebouwd. Een volledige handmatige WCAG-toets en veldmetingen staan open.
